@@ -1,0 +1,12 @@
+{
+  "name": "claude-wheel-spinner",
+  "description": "Claude Code 八輻輪思考圖示 mod / Eight-spoke wheel spinner mod",
+  "owner": { "name": "zirinandzennos" },
+  "plugins": [
+    {
+      "name": "wheel-spinner",
+      "source": "./",
+      "description": "桌面版的思考圈圈換成一格一格轉的八輻輪 / Desktop spinner replaced by a wheel turning in 45° steps"
+    }
+  ]
+}

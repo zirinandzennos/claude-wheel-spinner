@@ -1,0 +1,8 @@
+{
+  "name": "wheel-spinner",
+  "version": "0.1.0",
+  "description": "八輻輪思考圖示：桌面版的思考轉圈換成一格一格轉的八輻輪 / Eight-spoke wheel that turns in 45° steps in place of the desktop spinner.",
+  "author": { "name": "zirinandzennos" },
+  "license": "MIT",
+  "keywords": ["spinner", "wheel", "animation"]
+}
