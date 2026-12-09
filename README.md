@@ -4,17 +4,21 @@ Claude Code 桌面版的 mod：Claude 思考時那個轉圈圈，換成一個八
 
 A Claude Code mod for the desktop app: while Claude is working, the spinning circle is replaced by an eight-spoke wheel that turns in 45° steps, pausing after each one, eight steps to a full turn.
 
-![preview](docs/preview.png)
+![demo](docs/demo.gif)
+
+實際錄影 / Screen recording: [docs/demo.mp4](docs/demo.mp4)
 
 ## 說明 / Notes
 
 - 只換桌面版；終端機版維持原本的 spinner。
-- 整列只剩輪子：原本的思考字樣（例如 `Working`）、秒數和 token 數都不會顯示。
+- 換掉的是轉圈圖示本身；桌面版自己畫的 token 數和「思考中」字樣照常顯示（見上方錄影）。
 - 顏色固定為 `#D97757`，深淺底都看得到。節奏、大小、顏色是 `hooks/register.tsx` 開頭的常數（`STEP_SECONDS`、`MOVE_SHARE`、`SIZE`、`COLOR`）。
 
 - Desktop only; the terminal keeps its own spinner.
-- The row shows the wheel alone: the status word (such as `Working`), elapsed time and token count are not drawn.
+- Only the spinning icon is replaced; the token count and status the desktop app draws beside it still show (see the recording above).
 - The color is fixed at `#D97757`, readable on light and dark backgrounds. Speed, size and color are constants at the top of `hooks/register.tsx`.
+
+![wheel on light and dark backgrounds](docs/preview.png)
 
 ## 安裝 / Install
 

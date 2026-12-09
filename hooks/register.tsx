@@ -1,7 +1,7 @@
 import type { Register } from 'claude-code'
 
-// 桌面版：思考那一列整列換成一個八輻輪，轉 45 度、停一下、再轉 45 度，8 格一圈。
-// 旁邊的字、秒數和 token 數都不畫。終端機沒有 Svg，維持原本的 spinner。
+// 桌面版：思考時的轉圈圖示換成一個八輻輪，轉 45 度、停一下、再轉 45 度，8 格一圈。
+// Working 等字不畫；桌面版自己畫的 token 數和「思考中」照常顯示。終端機沒有 Svg，維持原本的 spinner。
 
 const STEPS = 8 // 一圈幾格
 const STEP_SECONDS = 0.6 // 每格的時間（轉動＋停頓）
